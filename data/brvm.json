@@ -3,309 +3,309 @@
  "ecarts_topflop": [],
  "indices": [
   {
-   "fermeture": 232.93,
+   "fermeture": 231.14,
    "nom": "BRVM-30",
-   "variation": 0.03
+   "variation": -0.77
   },
   {
-   "fermeture": 479.29,
+   "fermeture": 475.96,
    "nom": "BRVM - COMPOSITE",
-   "variation": -0.01
+   "variation": -0.69
   },
   {
-   "fermeture": 181.93,
+   "fermeture": 179.74,
    "nom": "BRVM - PRESTIGE",
-   "variation": 0.03
+   "variation": -1.2
   },
   {
-   "fermeture": 322.39,
+   "fermeture": 320.77,
    "nom": "BRVM - PRINCIPAL",
-   "variation": -0.06
+   "variation": -0.5
   }
  ],
  "marche": "BRVM",
  "nombre": 48,
- "recupere": "2026-12-23T23:21:56Z",
+ "recupere": "2026-12-24T23:10:07Z",
  "source": "brvm.org",
  "valeurs": [
   {
-   "cloture": 2805.0,
+   "cloture": 2800.0,
    "nom": "SERVAIR ABIDJAN COTE D'IVOIRE",
-   "ouverture": 2825.0,
+   "ouverture": 2800.0,
    "ticker": "ABJC",
-   "variation": -0.71,
-   "veille": 2825.0,
-   "volume": 313.0
+   "variation": -0.18,
+   "veille": 2805.0,
+   "volume": 125.0
   },
   {
-   "cloture": 7950.0,
+   "cloture": 7980.0,
    "nom": "BRIDGE BANK GROUP COTE D'IVOIRE",
-   "ouverture": 7990.0,
+   "ouverture": 7900.0,
    "ticker": "BBGC",
-   "variation": -0.5,
-   "veille": 7990.0,
-   "volume": 7016.0
+   "variation": 0.38,
+   "veille": 7950.0,
+   "volume": 9749.0
   },
   {
-   "cloture": 7010.0,
+   "cloture": 7100.0,
    "nom": "BANQUE INTERNATIONALE POUR L’INDUSTRIE ET LE COMMERCE DU BENIN",
-   "ouverture": 7005.0,
+   "ouverture": 7025.0,
    "ticker": "BICB",
-   "variation": 0.07,
-   "veille": 7005.0,
-   "volume": 4187.0
+   "variation": 1.28,
+   "veille": 7010.0,
+   "volume": 252.0
   },
   {
-   "cloture": 27530.0,
+   "cloture": 27000.0,
    "nom": "BICI COTE D'IVOIRE",
-   "ouverture": 28000.0,
+   "ouverture": 26625.0,
    "ticker": "BICC",
-   "variation": 0.11,
-   "veille": 27530.0,
-   "volume": 212.0
+   "variation": -1.93,
+   "veille": 27000.0,
+   "volume": 285.0
   },
   {
-   "cloture": 1820.0,
+   "cloture": 1815.0,
    "nom": "BERNABE COTE D'IVOIRE",
-   "ouverture": 1700.0,
+   "ouverture": 1820.0,
    "ticker": "BNBC",
-   "variation": 7.06,
-   "veille": 1825.0,
-   "volume": 150.0
+   "variation": -0.27,
+   "veille": 1815.0,
+   "volume": 811.0
   },
   {
    "cloture": 8100.0,
    "nom": "BANK OF AFRICA BENIN",
-   "ouverture": 8015.0,
+   "ouverture": 8005.0,
    "ticker": "BOAB",
-   "variation": 1.19,
-   "veille": 8005.0,
-   "volume": 9248.0
+   "variation": 0.0,
+   "veille": 8100.0,
+   "volume": 2467.0
   },
   {
-   "cloture": 7495.0,
+   "cloture": 7490.0,
    "nom": "BANK OF AFRICA BURKINA FASO",
    "ouverture": 7505.0,
    "ticker": "BOABF",
-   "variation": -0.2,
-   "veille": 7510.0,
-   "volume": 6080.0
+   "variation": -0.07,
+   "veille": 7495.0,
+   "volume": 697.0
   },
   {
    "cloture": 11000.0,
    "nom": "BANK OF AFRICA COTE D'IVOIRE",
-   "ouverture": 10325.0,
+   "ouverture": 11000.0,
    "ticker": "BOAC",
-   "variation": -1.21,
-   "veille": 11050.0,
-   "volume": 28243.0
+   "variation": 0.0,
+   "veille": 11000.0,
+   "volume": 4587.0
   },
   {
-   "cloture": 5400.0,
+   "cloture": 5300.0,
    "nom": "BANK OF AFRICA MALI",
-   "ouverture": 5405.0,
+   "ouverture": 5400.0,
    "ticker": "BOAM",
-   "variation": 0.0,
-   "veille": 5400.0,
-   "volume": 7237.0
+   "variation": -1.85,
+   "veille": 5255.0,
+   "volume": 14327.0
   },
   {
-   "cloture": 4385.0,
+   "cloture": 4500.0,
    "nom": "BANK OF AFRICA NIGER",
-   "ouverture": 4350.0,
+   "ouverture": 4385.0,
    "ticker": "BOAN",
-   "variation": 0.0,
-   "veille": 4385.0,
-   "volume": 22768.0
+   "variation": 2.62,
+   "veille": 4495.0,
+   "volume": 4168.0
   },
   {
-   "cloture": 7745.0,
+   "cloture": 7880.0,
    "nom": "BANK OF AFRICA SENEGAL",
-   "ouverture": 7805.0,
+   "ouverture": 7745.0,
    "ticker": "BOAS",
-   "variation": -1.27,
-   "veille": 7845.0,
-   "volume": 1637.0
+   "variation": 1.74,
+   "veille": 7745.0,
+   "volume": 658.0
   },
   {
-   "cloture": 2380.0,
+   "cloture": 2495.0,
    "nom": "SICABLE COTE D'IVOIRE",
    "ouverture": 2380.0,
    "ticker": "CABC",
-   "variation": 0.0,
-   "veille": 2380.0,
-   "volume": 178.0
+   "variation": 4.83,
+   "veille": 2495.0,
+   "volume": 156.0
   },
   {
-   "cloture": 27000.0,
+   "cloture": 25000.0,
    "nom": "CORIS BANK INTERNATIONAL BURKINA FASO",
    "ouverture": 26305.0,
    "ticker": "CBIBF",
-   "variation": 0.0,
-   "veille": 26990.0,
-   "volume": 2871.0
+   "variation": -7.41,
+   "veille": 25000.0,
+   "volume": 2556.0
   },
   {
-   "cloture": 1190.0,
+   "cloture": 1180.0,
    "nom": "CFAO MOTORS COTE D'IVOIRE",
    "ouverture": 1190.0,
    "ticker": "CFAC",
-   "variation": 0.0,
+   "variation": -0.84,
    "veille": 1190.0,
-   "volume": 987.0
+   "volume": 221.0
   },
   {
-   "cloture": 3995.0,
+   "cloture": 4185.0,
    "nom": "CIE COTE D'IVOIRE",
    "ouverture": 4000.0,
    "ticker": "CIEC",
-   "variation": -0.12,
-   "veille": 3950.0,
-   "volume": 2685.0
+   "variation": 4.76,
+   "veille": 4190.0,
+   "volume": 1787.0
   },
   {
-   "cloture": 14440.0,
+   "cloture": 13700.0,
    "nom": "ECOBANK COTE D'IVOIRE",
    "ouverture": 13760.0,
    "ticker": "ECOC",
-   "variation": -0.07,
-   "veille": 14440.0,
-   "volume": 15288.0
+   "variation": -5.12,
+   "veille": 13700.0,
+   "volume": 11061.0
   },
   {
-   "cloture": 49.0,
+   "cloture": 50.0,
    "nom": "Ecobank Transnational Incorporated TOGO",
-   "ouverture": 48.0,
+   "ouverture": 49.0,
    "ticker": "ETIT",
-   "variation": 2.08,
-   "veille": 48.0,
-   "volume": 314089.0
+   "variation": 2.04,
+   "veille": 49.0,
+   "volume": 360591.0
   },
   {
    "cloture": 1380.0,
    "nom": "FILTISAC COTE D'IVOIRE",
-   "ouverture": 1400.0,
+   "ouverture": 1380.0,
    "ticker": "FTSC",
-   "variation": -1.43,
-   "veille": 1365.0,
-   "volume": 1338.0
+   "variation": 0.0,
+   "veille": 1380.0,
+   "volume": 591.0
   },
   {
    "cloture": 3640.0,
    "nom": "LOTERIE NATIONALE DU BENIN",
-   "ouverture": 3600.0,
+   "ouverture": 3640.0,
    "ticker": "LNBB",
-   "variation": 1.11,
-   "veille": 3620.0,
-   "volume": 1843.0
+   "variation": 0.0,
+   "veille": 3640.0,
+   "volume": 34.0
   },
   {
-   "cloture": 1500.0,
+   "cloture": 1600.0,
    "nom": "NEI-CEDA COTE D'IVOIRE",
-   "ouverture": 1600.0,
+   "ouverture": 1500.0,
    "ticker": "NEIC",
-   "variation": -6.25,
-   "veille": 1500.0,
-   "volume": 748.0
+   "variation": 6.67,
+   "veille": 1600.0,
+   "volume": 4354.0
   },
   {
-   "cloture": 15800.0,
+   "cloture": 16000.0,
    "nom": "NSIA BANQUE COTE D'IVOIRE",
-   "ouverture": 16080.0,
+   "ouverture": 16000.0,
    "ticker": "NSBC",
-   "variation": -1.74,
-   "veille": 16080.0,
-   "volume": 1060.0
+   "variation": 1.27,
+   "veille": 15800.0,
+   "volume": 289.0
   },
   {
-   "cloture": 11500.0,
+   "cloture": 11485.0,
    "nom": "NESTLE COTE D'IVOIRE",
-   "ouverture": 11400.0,
+   "ouverture": 11495.0,
    "ticker": "NTLC",
-   "variation": 1.77,
-   "veille": 11300.0,
-   "volume": 484.0
+   "variation": -0.13,
+   "veille": 11450.0,
+   "volume": 280.0
   },
   {
    "cloture": 2790.0,
    "nom": "ONATEL BURKINA FASO",
-   "ouverture": 2690.0,
+   "ouverture": 2790.0,
    "ticker": "ONTBF",
-   "variation": 3.53,
+   "variation": 0.0,
    "veille": 2790.0,
-   "volume": 12065.0
+   "volume": 658.0
   },
   {
-   "cloture": 20100.0,
+   "cloture": 20000.0,
    "nom": "ORANGE COTE D'IVOIRE",
-   "ouverture": 20490.0,
+   "ouverture": 20100.0,
    "ticker": "ORAC",
-   "variation": 0.0,
+   "variation": -0.5,
    "veille": 20100.0,
-   "volume": 276.0
+   "volume": 3672.0
   },
   {
-   "cloture": 2520.0,
+   "cloture": 2600.0,
    "nom": "ORAGROUP TOGO",
-   "ouverture": 2600.0,
+   "ouverture": 2405.0,
    "ticker": "ORGT",
-   "variation": -3.08,
-   "veille": 2520.0,
-   "volume": 599.0
-  },
-  {
-   "cloture": 7500.0,
-   "nom": "PALM COTE D'IVOIRE",
-   "ouverture": 7555.0,
-   "ticker": "PALC",
-   "variation": -0.66,
-   "veille": 7550.0,
-   "volume": 473.0
-  },
-  {
-   "cloture": 3365.0,
-   "nom": "TRACTAFRIC MOTORS COTE D'IVOIRE",
-   "ouverture": 3600.0,
-   "ticker": "PRSC",
-   "variation": -6.53,
-   "veille": 3335.0,
-   "volume": 96.0
-  },
-  {
-   "cloture": 2500.0,
-   "nom": "SAFCA COTE D'IVOIRE",
-   "ouverture": 2540.0,
-   "ticker": "SAFC",
-   "variation": 0.0,
-   "veille": 2500.0,
-   "volume": 32413.0
-  },
-  {
-   "cloture": 1300.0,
-   "nom": "SUCRIVOIRE COTE D'IVOIRE",
-   "ouverture": 1290.0,
-   "ticker": "SCRC",
    "variation": 3.17,
-   "veille": 1300.0,
-   "volume": 5081.0
+   "veille": 2600.0,
+   "volume": 1463.0
   },
   {
-   "cloture": 10360.0,
+   "cloture": 7550.0,
+   "nom": "PALM COTE D'IVOIRE",
+   "ouverture": 7550.0,
+   "ticker": "PALC",
+   "variation": 0.67,
+   "veille": 7500.0,
+   "volume": 778.0
+  },
+  {
+   "cloture": 3405.0,
+   "nom": "TRACTAFRIC MOTORS COTE D'IVOIRE",
+   "ouverture": 3405.0,
+   "ticker": "PRSC",
+   "variation": 1.19,
+   "veille": 3365.0,
+   "volume": 50.0
+  },
+  {
+   "cloture": 2510.0,
+   "nom": "SAFCA COTE D'IVOIRE",
+   "ouverture": 2505.0,
+   "ticker": "SAFC",
+   "variation": 0.4,
+   "veille": 2500.0,
+   "volume": 1095.0
+  },
+  {
+   "cloture": 1205.0,
+   "nom": "SUCRIVOIRE COTE D'IVOIRE",
+   "ouverture": 1205.0,
+   "ticker": "SCRC",
+   "variation": -7.31,
+   "veille": 1205.0,
+   "volume": 14584.0
+  },
+  {
+   "cloture": 11000.0,
    "nom": "SODE COTE D'IVOIRE",
-   "ouverture": 11200.0,
+   "ouverture": 10200.0,
    "ticker": "SDCC",
-   "variation": -7.5,
-   "veille": 10360.0,
-   "volume": 5194.0
+   "variation": 6.18,
+   "veille": 11000.0,
+   "volume": 117.0
   },
   {
-   "cloture": 2245.0,
+   "cloture": 2400.0,
    "nom": "AFRICA GLOBAL LOGISTICS COTE D'IVOIRE",
-   "ouverture": 2200.0,
+   "ouverture": 2150.0,
    "ticker": "SDSC",
-   "variation": -1.1,
-   "veille": 2245.0,
-   "volume": 9430.0
+   "variation": 6.9,
+   "veille": 2395.0,
+   "volume": 12855.0
   },
   {
    "cloture": 1495.0,
@@ -317,31 +317,31 @@
    "volume": 0.0
   },
   {
-   "cloture": 36900.0,
+   "cloture": 35350.0,
    "nom": "SOCIETE GENERALE COTE D'IVOIRE",
    "ouverture": 35350.0,
    "ticker": "SGBC",
-   "variation": -0.66,
-   "veille": 36605.0,
-   "volume": 16635.0
+   "variation": -4.2,
+   "veille": 35350.0,
+   "volume": 9141.0
   },
   {
-   "cloture": 1900.0,
+   "cloture": 1850.0,
    "nom": "VIVO ENERGY COTE D'IVOIRE",
-   "ouverture": 1900.0,
+   "ouverture": 1800.0,
    "ticker": "SHEC",
-   "variation": 0.0,
-   "veille": 1900.0,
-   "volume": 255.0
+   "variation": -2.63,
+   "veille": 1850.0,
+   "volume": 595.0
   },
   {
-   "cloture": 7200.0,
+   "cloture": 7205.0,
    "nom": "SOCIETE IVOIRIENNE DE BANQUE COTE D'IVOIRE",
    "ouverture": 7200.0,
    "ticker": "SIBC",
-   "variation": 0.0,
+   "variation": 0.07,
    "veille": 7200.0,
-   "volume": 36110.0
+   "volume": 6515.0
   },
   {
    "cloture": 8400.0,
@@ -355,83 +355,83 @@
   {
    "cloture": 1495.0,
    "nom": "ERIUM COTE D’IVOIRE",
-   "ouverture": 1400.0,
+   "ouverture": 1540.0,
    "ticker": "SIVC",
-   "variation": 6.79,
+   "variation": 0.0,
    "veille": 1495.0,
-   "volume": 556.0
+   "volume": 682.0
   },
   {
-   "cloture": 39000.0,
+   "cloture": 37500.0,
    "nom": "SOLIBRA COTE D'IVOIRE",
-   "ouverture": 39000.0,
+   "ouverture": 39800.0,
    "ticker": "SLBC",
-   "variation": 0.0,
-   "veille": 39000.0,
-   "volume": 13.0
+   "variation": -3.85,
+   "veille": 37500.0,
+   "volume": 44.0
   },
   {
-   "cloture": 17450.0,
+   "cloture": 17000.0,
    "nom": "SMB COTE D'IVOIRE",
-   "ouverture": 18000.0,
+   "ouverture": 17500.0,
    "ticker": "SMBC",
-   "variation": -1.13,
-   "veille": 17650.0,
-   "volume": 128.0
+   "variation": -2.58,
+   "veille": 17000.0,
+   "volume": 709.0
   },
   {
-   "cloture": 3995.0,
+   "cloture": 4000.0,
    "nom": "SONATEL SENEGAL",
-   "ouverture": 3995.0,
+   "ouverture": 3990.0,
    "ticker": "SNTS",
-   "variation": 0.0,
+   "variation": 0.13,
    "veille": 3995.0,
-   "volume": 97993.0
+   "volume": 30906.0
   },
   {
-   "cloture": 7800.0,
+   "cloture": 8000.0,
    "nom": "SOGB COTE D'IVOIRE",
-   "ouverture": 7545.0,
+   "ouverture": 7800.0,
    "ticker": "SOGC",
-   "variation": 3.38,
-   "veille": 7800.0,
-   "volume": 3467.0
+   "variation": 2.56,
+   "veille": 8000.0,
+   "volume": 1884.0
   },
   {
-   "cloture": 7545.0,
+   "cloture": 7550.0,
    "nom": "SAPH COTE D'IVOIRE",
    "ouverture": 7550.0,
    "ticker": "SPHC",
-   "variation": -0.07,
-   "veille": 7550.0,
-   "volume": 1608.0
+   "variation": 0.07,
+   "veille": 7545.0,
+   "volume": 281.0
   },
   {
-   "cloture": 2200.0,
+   "cloture": 2310.0,
    "nom": "SETAO COTE D'IVOIRE",
    "ouverture": 2200.0,
    "ticker": "STAC",
-   "variation": 2.56,
-   "veille": 2200.0,
-   "volume": 1144.0
+   "variation": 5.0,
+   "veille": 2310.0,
+   "volume": 2497.0
   },
   {
-   "cloture": 20450.0,
+   "cloture": 20000.0,
    "nom": "SITAB COTE D'IVOIRE",
-   "ouverture": 20400.0,
+   "ouverture": 20000.0,
    "ticker": "STBC",
-   "variation": 0.15,
-   "veille": 20420.0,
-   "volume": 431.0
+   "variation": -2.2,
+   "veille": 20000.0,
+   "volume": 588.0
   },
   {
-   "cloture": 2775.0,
+   "cloture": 2945.0,
    "nom": "TOTALENERGIES MARKETING COTE D'IVOIRE",
-   "ouverture": 2730.0,
+   "ouverture": 2725.0,
    "ticker": "TTLC",
-   "variation": 1.09,
-   "veille": 2725.0,
-   "volume": 1321.0
+   "variation": 6.13,
+   "veille": 2945.0,
+   "volume": 8598.0
   },
   {
    "cloture": 3400.0,
@@ -440,7 +440,7 @@
    "ticker": "TTLS",
    "variation": 0.0,
    "veille": 3400.0,
-   "volume": 3626.0
+   "volume": 1626.0
   },
   {
    "cloture": 44745.0,
@@ -458,7 +458,7 @@
    "ticker": "UNXC",
    "variation": 0.0,
    "veille": 1700.0,
-   "volume": 6714.0
+   "volume": 2358.0
   }
  ]
 }

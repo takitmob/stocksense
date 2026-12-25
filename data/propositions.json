@@ -1,6 +1,6 @@
 {
-  "genere": "2026-12-24T18:14:01.501Z",
-  "jour": "2026-12-24",
+  "genere": "2026-12-25T18:14:57.307Z",
+  "jour": "2026-12-25",
   "source": "Yahoo Finance (chart API, clôtures quotidiennes ajustées non retraitées) — lu côté serveur, hors contrainte CORS",
   "methode": "tendance + repli + tenue ; stop derrière le plus bas des 10 séances ; cible = 2 × le risque. Règle mécanique, aucune prévision : le but est de mesurer, pas de deviner.",
   "avertissement": "Ceci est une proposition en mode PAPIER. Aucun ordre n'est transmis par StockSense. Aucun rendement n'est promis.",
@@ -254,7 +254,7 @@
         "rsi14": 51.7,
         "mm50": 98.92,
         "mm200": 92.13,
-        "atr14": 2.1893,
+        "atr14": 2.1943,
         "plus_bas_10": 89.95,
         "seances": 252,
         "derniere_seance": 1798135200,
@@ -263,13 +263,13 @@
         "rsi_sous_seuil": false,
         "seuil_rsi": 50
       },
-      "prix_de_repli": 95.0107,
-      "ecart_repli_pct": 2.25,
+      "prix_de_repli": 95.0057,
+      "ecart_repli_pct": 2.26,
       "calcul_si_repli": {
-        "qte": 0.1783,
-        "montant": 16.94040781,
-        "risqueReel": 0.9999108574999995,
-        "pertePct": 0.9999108574999995,
+        "qte": 0.1784,
+        "montant": 16.949016880000002,
+        "risqueReel": 0.9998026600000003,
+        "pertePct": 0.9998026600000003,
         "rr": 2,
         "fraisAR": 0
       }
@@ -484,7 +484,7 @@
         "rsi14": 56.6,
         "mm50": 495.65,
         "mm200": 450.47,
-        "atr14": 13.4321,
+        "atr14": 13.4386,
         "plus_bas_10": 418.67,
         "seances": 251,
         "derniere_seance": 1798135201,
